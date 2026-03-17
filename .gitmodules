@@ -1,3 +1,6 @@
 [submodule "DIR-X3260_GPL_Release"]
 	path = DIR-X3260_GPL_Release
 	url = https://github.com/hsj79/dir-x3260-gplcode
+[submodule "gn"]
+	path = gn
+	url = https://github.com/hsj79/dir-x3260-gn
