@@ -1,0 +1,10 @@
+How to upgrade
+	Software needs upgrading in recoverymode mode (because software is not encrypted).
+	
+	*NOTE*, I have to say, if you modified something and cause some errors,
+	   the device may not be able to restart again.
+	   
+	   So, PLEASE MAKE SURE YOU REALLY KNOW WHAT YOU ARE DOING BEFORE YOU
+	   UPGRADE ANY UNOFFICIAL FIRMWARE.
+
+	If you want to upgrade back to the official software, you can upgrade the intermediate version(DIR-X3260_A1_V1.00B09_middle.img) first.
